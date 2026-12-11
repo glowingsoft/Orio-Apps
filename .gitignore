@@ -2,7 +2,6 @@
 
 # IDE and editors
 .idea/
-.vscode/
 
 # Dependencies
 node_modules/
@@ -80,8 +79,6 @@ memory/test_credentials.md
 
 # Mobile development
 android-sdk/
-.env
-.env.*
 *.env
 credentials.json
 *.key
@@ -96,3 +93,4 @@ credentials.json
 
 # Internal documents (reports, handover drafts) — kept out of the repository
 /docs/
+config.bat

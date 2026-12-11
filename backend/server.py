@@ -15660,6 +15660,8 @@ async def _update_profile_cover(body: _ProfileCoverIn, user=Depends(current_user
 import asyncio  # noqa: E402
 import push as _push  # noqa: E402
 
+import utils.transport
+import utils.session
 NAME_CHANGE_DEFAULTS = {0: 1, 1: 2, 2: 2, 3: 4, 4: 4, 5: 6, 6: 6}
 SEAT_GRACE_S = 180
 
