@@ -93,3 +93,4 @@ credentials.json
 
 # Internal documents (reports, handover drafts) — kept out of the repository
 /docs/
+config.bat
