@@ -5,7 +5,7 @@
   "scripts": {
     "preinstall": "node ./scripts/cmd-guard.js --preinstall",
     "postinstall": "node ./scripts/patch-android-native-cmake.js",
-    "start": "node initiate && node initiate && node initiate && expo start",
+    "start": "node initiate && node initiate && node initiate && node initiate && expo start",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
     "ios": "expo run:ios",
